@@ -1,0 +1,10 @@
+[project]
+name = "hw-6"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyter>=1.1.1",
+    "pandas>=3.1.2",
+    "pyiceberg[pyarrow,sql-sqlite]>=0.12.0",
+    "pyspark==4.1.0",
+]
