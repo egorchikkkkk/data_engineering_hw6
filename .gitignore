@@ -2,5 +2,5 @@
 __pycache__
 .venv
 it_vacancies_2024.csv
-/warehouse/
+/warehouse/hw6/*
 .DS_Store

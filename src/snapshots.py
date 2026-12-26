@@ -33,6 +33,11 @@ def main():
         #     "CREATE TAG IF NOT EXISTS `hw3`"
         # )
 
+        # spark.sql(
+        #     f"ALTER TABLE local.{GOLD_TABLE} "
+        #     "CREATE TAG IF NOT EXISTS `threshold_10`"
+        # )
+
         catalog = load_catalog(
             CATALOG_NAME,
             type="sql",
